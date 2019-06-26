@@ -4,9 +4,9 @@ ModuleNotFoundError: No module named 'grammarbot'
 
 Do 'file' -> 'add folder to workspace'
 
-2. ModuleNotFoundError: No module named 'pandas'
 ***
 
+`2. ModuleNotFoundError: No module named 'pandas'`
 -> try to download virtue environment
 (Python37) Olivias-MBP:python oliviashi$ source ./venv/bin/activate 
        permision denied??? 
