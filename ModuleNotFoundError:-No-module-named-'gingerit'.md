@@ -1,5 +1,5 @@
-* > ModuleNotFoundError: No module named 'gingerit'
-* > ModuleNotFoundError: No module named 'grammarbot'
+> ModuleNotFoundError: No module named 'gingerit'
+> ModuleNotFoundError: No module named 'grammarbot'
 
 * Do 'file' -> 'add folder to workspace'
 * pip3 install --user --upgrade pip
@@ -13,9 +13,9 @@
 > Password:
 > Unable to locate an executable at "/Library/Java/JavaVirtualMachines/jdk-11.0.1.jdk/Contents/Home/bin/apt" (-1)
 
-* This works!!! 
-``curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py``
-``python get-pip.py --force-reinstall``
+* This works!!! After that I can pip install pandas !! 
+`> curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py`
+`> python get-pip.py --force-reinstall`
 
 
 ***
