@@ -1,8 +1,15 @@
-1. import error
-ModuleNotFoundError: No module named 'gingerit'
-ModuleNotFoundError: No module named 'grammarbot'
+1. 
+`ModuleNotFoundError: No module named 'gingerit'`
+`ModuleNotFoundError: No module named 'grammarbot'`
 
-Do 'file' -> 'add folder to workspace'
+* Do 'file' -> 'add folder to workspace'
+* pip3 install --user --upgrade pip
+
+> (Python37) Olivias-MBP:LST oliviashi$ pip install pandas
+> Traceback (most recent call last):
+>   File "/usr/local/bin/pip", line 6, in <module>
+>     from pip._internal import main
+> ImportError: No module named pip._internal
 
 ***
 
