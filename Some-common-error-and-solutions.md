@@ -17,3 +17,4 @@ Do 'file' -> 'add folder to workspace'
 > /Users/oliviashi/Documents/software/python/SenSpePre/venv/bin/python
 > (venv) (Python37) Olivias-MBP:SenSpePre oliviashi$ which pip
 > /Users/oliviashi/Documents/software/python/SenSpePre/venv/bin/pip
+* ->do pip install tensorflow, not pip3 install... pip install pandas 
