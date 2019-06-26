@@ -1,7 +1,7 @@
 * > ModuleNotFoundError: No module named 'gingerit'
 * > ModuleNotFoundError: No module named 'grammarbot'
 
-* * Do 'file' -> 'add folder to workspace'
+###Do 'file' -> 'add folder to workspace'
 * * pip3 install --user --upgrade pip
 * > (Python37) Olivias-MBP:LST oliviashi$ pip install pandas
 * > Traceback (most recent call last):
