@@ -14,3 +14,7 @@ Do 'file' -> 'add folder to workspace'
        yay it worked!
 * ->but why did I have to install pandas again? Also I can't successfully install pandas... 
        I probably should install tensorflow instead... 
+* (venv) (Python37) Olivias-MBP:SenSpePre oliviashi$ which python
+/Users/oliviashi/Documents/software/python/SenSpePre/venv/bin/python
+* (venv) (Python37) Olivias-MBP:SenSpePre oliviashi$ which pip
+/Users/oliviashi/Documents/software/python/SenSpePre/venv/bin/pip
