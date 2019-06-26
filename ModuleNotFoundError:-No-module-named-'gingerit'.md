@@ -1,5 +1,5 @@
-> `ModuleNotFoundError: No module named 'gingerit'`
-> `ModuleNotFoundError: No module named 'grammarbot'`
+> ModuleNotFoundError: No module named 'gingerit'
+> ModuleNotFoundError: No module named 'grammarbot'
 
 * Do 'file' -> 'add folder to workspace'
 * pip3 install --user --upgrade pip
