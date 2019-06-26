@@ -14,8 +14,8 @@
 > Unable to locate an executable at "/Library/Java/JavaVirtualMachines/jdk-11.0.1.jdk/Contents/Home/bin/apt" (-1)
 
 * This works!!! After that I can pip install pandas !! 
-`> curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py`
-`> python get-pip.py --force-reinstall`
+> curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+> python get-pip.py --force-reinstall
 
 
 ***
