@@ -1,16 +1,17 @@
-1. 
 > `ModuleNotFoundError: No module named 'gingerit'`
 > `ModuleNotFoundError: No module named 'grammarbot'`
 
 * Do 'file' -> 'add folder to workspace'
 * pip3 install --user --upgrade pip
-
 > (Python37) Olivias-MBP:LST oliviashi$ pip install pandas
 > Traceback (most recent call last):
 >   File "/usr/local/bin/pip", line 6, in <module>
 >     from pip._internal import main
 > ImportError: No module named pip._internal
-
+* ImportError: No module named pip._internal
+> (Python37) Olivias-MBP:LST oliviashi$ sudo apt remove python-pip
+> Password:
+> Unable to locate an executable at "/Library/Java/JavaVirtualMachines/jdk-11.0.1.jdk/Contents/Home/bin/apt" (-1)
 
 ***
 
