@@ -11,10 +11,10 @@ Do 'file' -> 'add folder to workspace'
 (Python37) Olivias-MBP:python oliviashi$ source ./venv/bin/activate 
        permision denied??? 
 * ->close Anaconda and reopen
-       yay it worked!
+       yay I'm in (venv) (Python37) now!!
 * ->but why did I have to install pandas again? Also I can't successfully install pandas... 
        I probably should install tensorflow instead... 
-* (venv) (Python37) Olivias-MBP:SenSpePre oliviashi$ which python
-/Users/oliviashi/Documents/software/python/SenSpePre/venv/bin/python
-* (venv) (Python37) Olivias-MBP:SenSpePre oliviashi$ which pip
-/Users/oliviashi/Documents/software/python/SenSpePre/venv/bin/pip
+> * (venv) (Python37) Olivias-MBP:SenSpePre oliviashi$ which python
+> /Users/oliviashi/Documents/software/python/SenSpePre/venv/bin/python
+> * (venv) (Python37) Olivias-MBP:SenSpePre oliviashi$ which pip
+> /Users/oliviashi/Documents/software/python/SenSpePre/venv/bin/pip
